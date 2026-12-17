@@ -363,7 +363,7 @@ missions_ia_slot2 = {
 		position = 9
 		required_missions = { mission_ia_the_twin_city_showdown }
 		trigger = {
-			accepted_culture = culture_minnea-paulite
+			accepted_culture = culture_minnea_paulite
  		}
 		effect = {
 			region_mn = { add_permanent_claim = ROOT }
@@ -469,9 +469,12 @@ missions_ia_slot3 = {
 		required_missions = { mission_ia_invade_illinois }
 		trigger = {
             1429 = {
-                owner = {
-                    is_rival = ROOT
-                }
+				OR = {
+					country_or_non_sovereign_subject_holds = ROOT
+					owner = {
+						is_rival = ROOT
+					}
+				}
             }
  		}
 		effect = {

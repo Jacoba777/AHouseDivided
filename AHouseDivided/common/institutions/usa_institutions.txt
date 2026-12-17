@@ -1448,12 +1448,13 @@ manufactories = {
 			scale = yes
 			potential = {
 				OR = {
-					trade_goods = coffee
+					trade_goods = sunflowers
 					trade_goods = cotton
 					trade_goods = sugar
 					trade_goods = tobacco
-					trade_goods = tea
-					trade_goods = cocoa
+					trade_goods = berries
+					trade_goods = apples
+					trade_goods = nuts
 				}
 				manufactories_origin = {
 					same_continent = PREV
@@ -1469,12 +1470,9 @@ manufactories = {
 			scale = yes
 			potential = {
 				OR = {
-					trade_goods = ivory
-					trade_goods = slaves
-					trade_goods = spices
-					trade_goods = cloves
+					trade_goods = drugs
 					trade_goods = fur
-					trade_goods = incense
+					trade_goods = building_materials
 				}
 				manufactories_origin = {
 					same_continent = PREV
@@ -1491,8 +1489,12 @@ manufactories = {
 			potential = {
 				OR = {
 					trade_goods = grain
+					trade_goods = corn
 					trade_goods = livestock
 					trade_goods = wine
+					trade_goods = tomato
+					trade_goods = soybeans
+					trade_goods = oats
 				}
 				manufactories_origin = {
 					same_continent = PREV
@@ -1512,7 +1514,7 @@ manufactories = {
 					trade_goods = gems
 					trade_goods = tropical_wood
 					trade_goods = glass
-					trade_goods = chinaware
+					trade_goods = steel
 				}
 				manufactories_origin = {
 					same_continent = PREV
@@ -1582,12 +1584,13 @@ manufactories = {
 			scale = yes
 			potential = {
 				OR = {
-					trade_goods = coffee
+					trade_goods = sunflowers
 					trade_goods = cotton
 					trade_goods = sugar
 					trade_goods = tobacco
-					trade_goods = tea
-					trade_goods = cocoa
+					trade_goods = berries
+					trade_goods = apples
+					trade_goods = nuts
 				}
 				manufactories_origin = {
 					NOT = { same_continent = PREV }
@@ -1603,12 +1606,9 @@ manufactories = {
 			scale = yes
 			potential = {
 				OR = {
-					trade_goods = ivory
-					trade_goods = slaves
-					trade_goods = spices
-					trade_goods = cloves
+					trade_goods = drugs
 					trade_goods = fur
-					trade_goods = incense
+					trade_goods = building_materials
 				}
 				manufactories_origin = {
 					NOT = { same_continent = PREV }
@@ -1625,8 +1625,12 @@ manufactories = {
 			potential = {
 				OR = {
 					trade_goods = grain
+					trade_goods = corn
 					trade_goods = livestock
 					trade_goods = wine
+					trade_goods = tomato
+					trade_goods = soybeans
+					trade_goods = oats
 				}
 				manufactories_origin = {
 					NOT = { same_continent = PREV }
@@ -1646,7 +1650,7 @@ manufactories = {
 					trade_goods = gems
 					trade_goods = tropical_wood
 					trade_goods = glass
-					trade_goods = chinaware
+					trade_goods = steel
 				}
 				manufactories_origin = {
 					NOT = { same_continent = PREV }
