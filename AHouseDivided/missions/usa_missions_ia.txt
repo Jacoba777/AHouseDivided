@@ -468,14 +468,14 @@ missions_ia_slot3 = {
 		position = 5
 		required_missions = { mission_ia_invade_illinois }
 		trigger = {
-            1429 = {
+      1429 = {
 				OR = {
 					country_or_non_sovereign_subject_holds = ROOT
 					owner = {
-						is_rival = ROOT
+						is_enemy = ROOT
 					}
 				}
-            }
+      }
  		}
 		effect = {
 			area_il_chicago = { add_permanent_claim = ROOT }
