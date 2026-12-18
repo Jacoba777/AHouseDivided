@@ -107,7 +107,7 @@ empire_state_building = {
 		}
 		country_modifiers = {
 			build_cost = -0.1
-			local_time = -0.1
+			build_time = -0.1
 		}
 		on_upgraded = {
 		}

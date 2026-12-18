@@ -323,7 +323,9 @@ missions_ny_slot2 = {
                 has_opinion = { who = ROOT  value = 150 }
                 trust = { who = ROOT  value = 80 }
                 total_development = 200
-                continent = continent_west
+				capital_scope = {
+					continent = continent_west
+				}
             }
  		}
 		effect = {
